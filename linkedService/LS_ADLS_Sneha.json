@@ -1,0 +1,10 @@
+{
+	"name": "LS_ADLS_Sneha",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncprojectsneha.dfs.core.windows.net/"
+		}
+	}
+}
