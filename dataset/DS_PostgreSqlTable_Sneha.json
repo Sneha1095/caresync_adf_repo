@@ -1,0 +1,12 @@
+{
+	"name": "DS_PostgreSqlTable_Sneha",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_PostgresSQL_Sneha",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}
