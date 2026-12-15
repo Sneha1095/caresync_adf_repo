@@ -1,0 +1,10 @@
+{
+	"name": "LS_AzureKeyVault_Sneha",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://caresync-keyvault-sneha.vault.azure.net/"
+		}
+	}
+}
