@@ -1,0 +1,23 @@
+{
+	"name": "LS_AzureSqlDatabase_Sneha",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "server-caresync-sneha.database.windows.net",
+			"database": "sql-db-caresync-sneha",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "snehacaresync",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault_Sneha",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "sql-password-sneha"
+			}
+		}
+	}
+}
